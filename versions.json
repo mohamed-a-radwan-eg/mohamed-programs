@@ -112,24 +112,24 @@
       "preRelease": false
     },
     {
-      "currentVersion": "1.4",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/print-v1.4/print-app.apk",
+      "currentVersion": "2.0.0",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/print-v2.0.0-preview/print-v20-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "print-app",
       "name": "طابعتي",
       "platform": "android",
       "releaseDate": "2026-12-04",
-      "releaseNotes": "قائمة انتظار طباعة، توزيع النسخ على الطابعات، N-up حتى 16. معاينة 1.4.3 (2026-12-14): إصلاح طباعة USB بعد تأكيد محمد أن توصيله USB لا شبكة — اختيار قناة الطابعة بالبروتوكول، إرسال موثوق مع تقدم حقيقي، تأكيد اكتمال من الطابعة، سجل تشخيص قابل للمشاركة؛ 446/446 اختباراً وتنتظر اختباره على طابعته. أمر محمد 2026-12-14 برفع التحديث على الموقع وإرساله تلقائياً عند الانتهاء؛ حزمة النشر جاهزة في print-apk/PUBLISH-1.4.3.md — النهائية تُبنى برابط versions.json الحي مضمّناً (كل النسخ الحالية قناتها فارغة) وتُنشر على GitHub بعد اختباره وجلسة دخول واحدة منه.",
+      "releaseNotes": "إعادة صياغة حديثة + إصلاح سرعة الإرسال",
       "status": "final-awaiting-owner-device-test",
       "updateMechanism": "android-notify",
-      "versionCode": 5,
+      "versionCode": 12,
       "previewVersion": "1.4.3-preview",
       "previewVersionCode": 8,
       "previewSha256": "183b399b7bbb9f8e78519c1a18a9b61c2fa32b9f0a5c907c332a64f2ef6c8949",
-      "sha256": "5e11d05cbd0d8ed3d1ac2f4f8e9a614254fff55dabe4f6419006cb18c56e01db",
-      "releaseTag": "print-v1.4",
+      "sha256": "8360ec120dee57736691896cfd6cb7a348e1616c0e1c40d7d6e743a730584418",
+      "releaseTag": "print-v2.0.0-preview",
       "published": true,
-      "preRelease": false
+      "preRelease": true
     },
     {
       "currentVersion": "1.0-preview",
