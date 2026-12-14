@@ -39,21 +39,21 @@
       "preRelease": true
     },
     {
-      "currentVersion": "1.2.0",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/emis-v1.2.0/EmisAssistant.zip",
+      "currentVersion": "1.3.1-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/emis-v1.3.1-preview/EmisAssistant-1.3.1-preview.zip",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "emis-assistant",
       "name": "مساعد بيانات الوزارة",
       "platform": "windows",
-      "releaseDate": "2026-12-04",
+      "releaseDate": "2026-12-14",
       "releaseNotes": "معايرة صفحات سجل الطالب والغياب الأسبوعي والإعفاءات (4 من 6 صفحات)، وضع تجريبي افتراضي قبل الحفظ. معاينة 1.3.0-preview (2026-12-13): فحص تحديث داخل البرنامج يقرأ هذا الملف، تحقق SHA-256 قبل التثبيت، والإعدادات في %AppData% — الرابط فارغ والفحص معطّل بصراحة حتى أول نشر بموافقة محمد.",
       "status": "final-awaiting-owner-pc-test",
       "updateMechanism": "velopack-github",
       "versionCode": null,
-      "sha256": "26f70e421af1267e9f47f956751b150d2be198c0ac05aa8c4d70747e179c279d",
-      "releaseTag": "emis-v1.2.0",
+      "sha256": "f013fab1388d11c436e4f7a4c1e866b8f54a8c3df8766d92252433e034e50ffd",
+      "releaseTag": "emis-v1.3.1-preview",
       "published": true,
-      "preRelease": false
+      "preRelease": true
     },
     {
       "currentVersion": "1.1.2",
@@ -88,17 +88,17 @@
       "preRelease": false
     },
     {
-      "currentVersion": "1.4.3",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/scanner-v1.4.3/docscan-app.apk",
+      "currentVersion": "1.6.1-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/scanner-v1.6.1-preview/docscan-1.6.1-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "document-scanner",
       "name": "ماسح المستندات",
       "platform": "android",
-      "releaseDate": null,
+      "releaseDate": "2026-12-14",
       "releaseNotes": "كشف أبيض على أبيض وحارس عدم التدمير. بقرار محمد 2026-12-13 صار متصلاً بالنت اتصالاً كاملاً: تنبيه بالتحديث + مزامنة سحابية على Google Drive الخاص به + نسخ احتياطي (خطة: online-scanner-plan.md) — يُنفَّذ بعد إعادة اختبار 1.4.3 على جهازه. بُنيت معاينة 1.6.0 (مزامنة Drive ثنائية الاتجاه + نسخ احتياطي + تنبيه تحديث، اختبارات ناجحة) وتنتظر اختبار محمد على جهازه وجلسة إعداد Google الواحدة؛ 1.4.3 يبقى الحالي حتى اعتماده.",
       "status": "awaiting-owner-retest",
       "updateMechanism": "android-notify",
-      "versionCode": 12,
+      "versionCode": 15,
       "onlineFeatures": [
         "update-notify",
         "google-drive-sync",
@@ -106,10 +106,10 @@
       ],
       "previewVersion": "1.6.0-preview",
       "previewVersionCode": 14,
-      "sha256": "94517910b140e5949de360bf70955ba3e9dbb6e0ea985149c39f1641821d8f2c",
-      "releaseTag": "scanner-v1.4.3",
+      "sha256": "cf3dac20f0316154394b9572fffada2a8ec5bf5c2e4176ad30b2a21f9057451d",
+      "releaseTag": "scanner-v1.6.1-preview",
       "published": true,
-      "preRelease": false
+      "preRelease": true
     },
     {
       "currentVersion": "2.0.1",
