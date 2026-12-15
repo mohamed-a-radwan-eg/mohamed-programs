@@ -88,17 +88,17 @@
       "preRelease": false
     },
     {
-      "currentVersion": "1.6.1-preview",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/scanner-v1.6.1-preview/docscan-1.6.1-preview.apk",
+      "currentVersion": "1.8.0-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/scanner-v1.8.0-preview/docscan-1.8.0-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "document-scanner",
       "name": "ماسح المستندات",
       "platform": "android",
-      "releaseDate": "2026-12-14",
+      "releaseDate": "2026-12-15",
       "releaseNotes": "كشف أبيض على أبيض وحارس عدم التدمير. بقرار محمد 2026-12-13 صار متصلاً بالنت اتصالاً كاملاً: تنبيه بالتحديث + مزامنة سحابية على Google Drive الخاص به + نسخ احتياطي (خطة: online-scanner-plan.md) — يُنفَّذ بعد إعادة اختبار 1.4.3 على جهازه. بُنيت معاينة 1.6.0 (مزامنة Drive ثنائية الاتجاه + نسخ احتياطي + تنبيه تحديث، اختبارات ناجحة) وتنتظر اختبار محمد على جهازه وجلسة إعداد Google الواحدة؛ 1.4.3 يبقى الحالي حتى اعتماده.",
       "status": "awaiting-owner-retest",
       "updateMechanism": "android-notify",
-      "versionCode": 15,
+      "versionCode": 17,
       "onlineFeatures": [
         "update-notify",
         "google-drive-sync",
@@ -106,8 +106,8 @@
       ],
       "previewVersion": "1.6.0-preview",
       "previewVersionCode": 14,
-      "sha256": "cf3dac20f0316154394b9572fffada2a8ec5bf5c2e4176ad30b2a21f9057451d",
-      "releaseTag": "scanner-v1.6.1-preview",
+      "sha256": "ac629408683fd4ede0a955242df9484035df68187d89a6f7a8effb83ddfcd6a3",
+      "releaseTag": "scanner-v1.8.0-preview",
       "published": true,
       "preRelease": true
     },
