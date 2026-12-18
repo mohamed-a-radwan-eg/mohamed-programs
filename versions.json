@@ -73,21 +73,21 @@
       "versionCode": null
     },
     {
-      "currentVersion": "2.22-preview",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.22-preview/quran-v222-preview.apk",
+      "currentVersion": "2.23-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.23-preview/quran-v223-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "quran-app",
       "name": "القرآن الكريم",
       "platform": "android",
-      "preRelease": true, "previewVersion": "2.22-preview", "previewVersionCode": 25,
+      "preRelease": true, "previewVersion": "2.23-preview", "previewVersionCode": 26,
       "published": true,
       "releaseDate": "2026-12-18",
-      "releaseNotes": "معاينة 2.22-preview (2026-12-18): إعادة تصميم فاخرة لواجهة التطبيق وتجربة الاستخدام، تنتظر اختبار محمد على جهازه وليست إصداراً نهائياً.",
-      "releaseTag": "quran-v2.22-preview",
-      "sha256": "469b81d02ae2589a4bd018ce5d37541799bb466f11391c68a111dbd01952443b",      "size": 41481333,
+      "releaseNotes": "معاينة 2.23-preview (2026-12-18): تنتظر اختبار محمد على جهازه وليست إصداراً نهائياً.",
+      "releaseTag": "quran-v2.23-preview",
+      "sha256": "e52d37357bef02209e74fd77e5221f9cbc3336c2095cdc5a569d452b10c20e28",      "size": 41501813,
       "status": "preview-awaiting-owner-device-test",
       "updateMechanism": "android-notify",
-      "versionCode": 25
+      "versionCode": 26
     },
     {
       "currentVersion": "1.8.3-preview",
