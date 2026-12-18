@@ -1,6 +1,6 @@
 {
   "$schema-note": "ملف إصدارات موحد لبرامج محمد رضوان — تحديث أمني 2026-12-17: معاينات preRelease للماسح وطابعتي وسجلات المدرسة ومساعد الوزارة، بلا ترقية stable وبلا المنزّل المتوقف.",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "githubAccount": "mohamed-a-radwan-eg",
   "owner": "Mohamed A Radwan",
   "programs": [
@@ -73,21 +73,21 @@
       "versionCode": null
     },
     {
-      "currentVersion": "2.20",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.20/quran-app.apk",
+      "currentVersion": "2.22-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.22-preview/quran-v222-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "quran-app",
       "name": "القرآن الكريم",
       "platform": "android",
-      "preRelease": false,
+      "preRelease": true, "previewVersion": "2.22-preview", "previewVersionCode": 25,
       "published": true,
-      "releaseDate": "2026-12-04",
-      "releaseNotes": "المنشاوي القارئ الأساسي مع مصحف كامل دون إنترنت (مقاطع وآيات)، تفسير الميسر لكل آية، صفحات مصحف المدينة الحقيقية.",
-      "releaseTag": "quran-v2.20",
-      "sha256": "3dbd9a77a61024bb189a2fcf87006bf23ada45d1a0575a2749b3466c04d21364",
-      "status": "final-awaiting-owner-device-test",
+      "releaseDate": "2026-12-18",
+      "releaseNotes": "معاينة 2.22-preview (2026-12-18): إعادة تصميم فاخرة لواجهة التطبيق وتجربة الاستخدام، تنتظر اختبار محمد على جهازه وليست إصداراً نهائياً.",
+      "releaseTag": "quran-v2.22-preview",
+      "sha256": "469b81d02ae2589a4bd018ce5d37541799bb466f11391c68a111dbd01952443b",      "size": 41481333,
+      "status": "preview-awaiting-owner-device-test",
       "updateMechanism": "android-notify",
-      "versionCode": 23
+      "versionCode": 25
     },
     {
       "currentVersion": "1.8.3-preview",
@@ -215,7 +215,7 @@
       "versionCode": 7
     }
   ],
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-18",
   "reelmakerManifestUrl": "https://raw.githubusercontent.com/mohamed-a-radwan-eg/reelmaker/main/version.json",
   "repository": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
   "versionsUrl": "https://raw.githubusercontent.com/mohamed-a-radwan-eg/mohamed-programs/main/versions.json"
