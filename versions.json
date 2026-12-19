@@ -73,21 +73,21 @@
       "versionCode": null
     },
     {
-      "currentVersion": "2.25-preview",
-      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.25-preview/quran-v225-preview.apk",
+      "currentVersion": "2.26-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/quran-v2.26-preview/quran-v226-preview.apk",
       "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
       "id": "quran-app",
       "name": "القرآن الكريم",
       "platform": "android",
-      "preRelease": true, "previewVersion": "2.25-preview", "previewVersionCode": 28,
+      "preRelease": true, "previewVersion": "2.26-preview", "previewVersionCode": 29,
       "published": true,
       "releaseDate": "2026-12-19",
-      "releaseNotes": "معاينة 2.25-preview (2026-12-19): إصلاح فلاش الواجهة القديمة — شاشة بدء ذهبية تغطي التحميل وتختفي عند جاهزية الواجهة، مع حماية 10 ثواني. تثبيت فوق 2.24 بنفس التوقيع. تنتظر اختبار محمد على جهازه وليست إصداراً نهائياً.",
-      "releaseTag": "quran-v2.25-preview",
-      "sha256": "f05ce05df11e1d8e10f9e1fd3a6a757b306725614dfd967c54b3d7a9436ffda5",      "size": 41514251,
+      "releaseNotes": "معاينة 2.26-preview (2026-12-19): فتح سريع — تقليص بيانات الصفحة من 160MB إلى 651KB وتحميل البيانات عند فتح قسمها، وشاشة ذهبية تختفي فور جاهزية الواجهة، دون أي انتظار. تثبيت فوق 2.25 بنفس التوقيع. تنتظر اختبار محمد على جهازه وليست إصداراً نهائياً.",
+      "releaseTag": "quran-v2.26-preview",
+      "sha256": "017a650a03623954906d71249e280f74dc33fb8b3de6ab67a917ab63ed1ecea3",      "size": 25246215,
       "status": "preview-awaiting-owner-device-test",
       "updateMechanism": "android-notify",
-      "versionCode": 28
+      "versionCode": 29
     },
     {
       "currentVersion": "1.8.3-preview",
