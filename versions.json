@@ -213,6 +213,26 @@
       "status": "awaiting-owner-trial",
       "updateMechanism": "android-notify",
       "versionCode": 7
+    },
+    {
+      "currentVersion": "1.6-preview",
+      "downloadUrl": "https://github.com/mohamed-a-radwan-eg/mohamed-programs/releases/download/takallam-v1.6-preview/takallam-v16-preview.apk",
+      "githubRepo": "https://github.com/mohamed-a-radwan-eg/mohamed-programs",
+      "id": "takallam",
+      "name": "تكلّم",
+      "platform": "android",
+      "preRelease": true,
+      "previewVersion": "1.6-preview",
+      "previewVersionCode": 7,
+      "published": true,
+      "releaseDate": "2026-12-19",
+      "releaseNotes": "معاينة تنتظر اختبار محمد، واجهة 3D، مكالمة حية، محادثة حرة، مفتاحان تبديل، حماية، تحديث داخلي، توقيع جديد.",
+      "releaseTag": "takallam-v1.6-preview",
+      "sha256": "bf719c056fbd853605fc921a88e221eb8eccca6a9fcb3d28d0c608e7f5855444",
+      "size": 304942,
+      "status": "preview-awaiting-owner-device-test",
+      "updateMechanism": "android-notify",
+      "versionCode": 7
     }
   ],
   "publishedAt": "2026-12-19",
